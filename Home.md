@@ -7,3 +7,5 @@
 3 - [Documento de Visão](https://github.com/anafalcao/QS-ChernoStation/blob/master/Documento%20de%20Vis%C3%A3o.pdf)
 
 4 - [Mock do Front-End da Aplicação](https://github.com/anafalcao/QS-ChernoStation/blob/master/Mock%20Versa%CC%83o%201%20front-end%20-%20ChernoStation.pdf)
+
+5 - [Modelo Entidade Relacionamento](https://github.com/anafalcao/QS-ChernoStation/blob/master/ChernoStation.png)
