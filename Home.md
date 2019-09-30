@@ -12,3 +12,5 @@
 
 6 - [Mock do Front-End da Aplicação](https://github.com/anafalcao/QS-ChernoStation/blob/master/Mock%20Versa%CC%83o%201%20front-end%20-%20ChernoStation.pdf)
 
+7 - [Tecnologias Utilizadas](https://github.com/anafalcao/QS-ChernoStation/wiki/Tecnologias-utilizadas)
+
