@@ -14,3 +14,5 @@
 
 7 - [Tecnologias Utilizadas](https://github.com/anafalcao/QS-ChernoStation/wiki/Tecnologias-utilizadas)
 
+8 - [Apresentação 1](https://github.com/anafalcao/QS-ChernoStation/blob/master/QS%20-%20Iterac%CC%A7a%CC%83o%201.pdf)
+
