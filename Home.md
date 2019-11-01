@@ -12,7 +12,7 @@
 
 6- [Modelo Entidade Relacionamento](https://github.com/anafalcao/QS-ChernoStation/blob/master/ChernoStation.png)
 
-7 - [Diagrama de Classes](https://github.com/anafalcao/QS-ChernoStation/blob/master/diagrama%20de%20classe.jpeg)
+7 - [Diagrama de Classes](https://github.com/anafalcao/QS-ChernoStation/blob/master/Diagrama%20de%20classes%20ver%202.PNG)
 
 8 - [Mock do Front-End da Aplicação](https://github.com/anafalcao/QS-ChernoStation/blob/master/Mock%20Versa%CC%83o%201%20front-end%20-%20ChernoStation.pdf)
 
