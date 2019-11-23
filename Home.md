@@ -14,7 +14,7 @@
 
 7 - [Diagrama de Classes](https://github.com/anafalcao/QS-ChernoStation/blob/master/Diagrama%20de%20classes%20ver%202.PNG)
 
-8 - [Tabela de operações de instanciação](https://github.com/anafalcao/QS-ChernoStation/blob/master/Instancia%C3%A7%C3%A3o.PNG)
+8 - [Tabela de operações de instanciação](https://github.com/anafalcao/QS-ChernoStation/blob/master/Opera%C3%A7%C3%A3o%20Instancia%C3%A7%C3%A3o.pdf)
 
 9- [Mock do Front-End da Aplicação](https://github.com/anafalcao/QS-ChernoStation/blob/master/Mock%20Versa%CC%83o%201%20front-end%20-%20ChernoStation.pdf)
 
