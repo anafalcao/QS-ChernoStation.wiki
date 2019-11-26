@@ -22,3 +22,6 @@
 
 11 - [Apresentação 1](https://github.com/anafalcao/QS-ChernoStation/blob/master/QS%20-%20Iterac%CC%A7a%CC%83o%201.pdf)
 
+12 - [Apresentação 2](https://github.com/anafalcao/QS-ChernoStation/blob/master/ChernoApresenta%C3%A7%C3%A3o%202.pptx)
+
+13 - [Modelo BPMN](https://github.com/anafalcao/QS-ChernoStation/blob/master/BPMN_expense.bpmn)
