@@ -26,4 +26,4 @@
 
 13 - [Modelo BPMN](https://github.com/anafalcao/QS-ChernoStation/blob/master/BPMN_expense.bpmn)
 
-14 - [Qualidade MPS] (https://github.com/anafalcao/QS-ChernoStation/blob/master/QualidadeMPS.md)
+14 - [Qualidade MPS](https://github.com/anafalcao/QS-ChernoStation/blob/master/QualidadeMPS.md)
